@@ -1,0 +1,23 @@
+# 🐍 Python for Cybersecurity
+
+Welcome to the **Python for Cybersecurity** series repository!
+
+This repository contains the source code, examples, and exercises covered throughout the articles in the series.
+
+## 📂 Source Code
+
+All source code is organized inside the `src/` directory.
+
+Each folder corresponds to a specific article, so you can easily follow along and find the examples covered in the series.
+
+| Topics | Source Code |
+|---|---|
+| Python for Cybersecurity - Understanding Variables | View files |
+| Python for Cybersecurity - Console Input and Output | View files |
+| Python for Cybersecurity - Formatting Console Output | View files |
+| Python for Cybersecurity - Evaluating Situations with Boolean Expressions | View files |
+| Python for Cybersecurity - Making Decisions with Conditional Statements | [View files](./src/python-for-cybersecurity-making-decisions-with-conditional-statements/) |
+
+Simply find the article you're following and click **View files** to explore its source code and related materials.
+
+Happy Coding! 🚀
