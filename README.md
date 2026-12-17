@@ -13,7 +13,7 @@ Each folder corresponds to a specific article, so you can easily follow along an
 | Topics | Source Code |
 |---|---|
 | Python for Cybersecurity - Understanding Variables | [View files](./src/python-for-cybersecurity-understanding-variables/) |
-| Python for Cybersecurity - Console Input and Output | View files |
+| Python for Cybersecurity - Console Input and Output | [View files](./src/python-for-cybersecurity-console-input-and-output/) |
 | Python for Cybersecurity - Formatting Console Output | View files |
 | Python for Cybersecurity - Evaluating Situations with Boolean Expressions | View files |
 | Python for Cybersecurity - Making Decisions with Conditional Statements | [View files](./src/python-for-cybersecurity-making-decisions-with-conditional-statements/) |
